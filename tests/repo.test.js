@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Author: Pedro Sordo Martinez <amurlaniakea@gmail.com>
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+test("repo files, SPDX, authorship and trilingual markers", () => {
+  const html = fs.readFileSync("index.html", "utf8");
+  const readme = fs.readFileSync("README.md", "utf8");
+  assert.ok(html.includes("AGPL-3.0-or-later"));
+  assert.ok(html.includes("Pedro Sordo"));
+  assert.ok(html.includes("amurlaniakea@gmail.com"));
+  assert.ok(readme.includes("Espanol") || readme.includes("Español"));
+  assert.ok(readme.includes("Francais") || readme.includes("Français"));
+  assert.ok(readme.includes("English"));
+});
