@@ -7,9 +7,12 @@ test("repo files, SPDX, authorship, trilingual markers, screenshot and DOI", () 
   const html = fs.readFileSync("index.html", "utf8");
   const readme = fs.readFileSync("README.md", "utf8");
   const cff = fs.readFileSync("CITATION.cff", "utf8");
+  const license = fs.readFileSync("LICENSE", "utf8");
   assert.ok(html.includes("AGPL-3.0-or-later"));
   assert.ok(html.includes("Pedro Sordo"));
   assert.ok(html.includes("amurlaniakea@gmail.com"));
+  assert.ok(license.includes("GNU AFFERO GENERAL PUBLIC LICENSE"));
+  assert.ok(license.includes("Version 3"));
   assert.ok(readme.includes("Espanol") || readme.includes("Español"));
   assert.ok(readme.includes("Francais") || readme.includes("Français"));
   assert.ok(readme.includes("English"));
