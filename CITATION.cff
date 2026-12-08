@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: Strange-Attractors-Lab
+type: software
+version: v1.0.0
+date-released: 2026-12-08
+license: AGPL-3.0-or-later
+repository-code: https://github.com/amurlaniakea/Strange-Attractors-Lab
+url: https://amurlaniakea.github.io/Strange-Attractors-Lab/
+doi: 10.5281/zenodo.24983414
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24983414
+    description: DOI for version v1.0.0
+  - type: doi
+    value: 10.5281/zenodo.24983413
+    description: Concept DOI representing all versions
+authors:
+  - family-names: Sordo Martinez
+    given-names: Pedro
+    email: amurlaniakea@gmail.com
