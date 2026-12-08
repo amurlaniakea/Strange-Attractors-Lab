@@ -1,5 +1,7 @@
 # Strange-Attractors-Lab
 
+![Strange-Attractors-Lab Screenshot](assets/screenshot.png)
+
 ## Español
 Simulador interactivo en tiempo real (RK4, cero dependencias, ES/FR/EN) de sistemas dinamicos fuera del equilibrio: Lorenz, Rossler, Rikitake y doble neurona Hindmarsh-Rose, con exponentes de Lyapunov y referencias con DOI.
 Autor: Pedro Sordo Martinez (<amurlaniakea@gmail.com>) — Licencia: AGPL-3.0-or-later.

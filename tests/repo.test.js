@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-test("repo files, SPDX, authorship and trilingual markers", () => {
+test("repo files, SPDX, authorship, trilingual markers and screenshot", () => {
   const html = fs.readFileSync("index.html", "utf8");
   const readme = fs.readFileSync("README.md", "utf8");
   assert.ok(html.includes("AGPL-3.0-or-later"));
@@ -12,4 +12,6 @@ test("repo files, SPDX, authorship and trilingual markers", () => {
   assert.ok(readme.includes("Espanol") || readme.includes("Español"));
   assert.ok(readme.includes("Francais") || readme.includes("Français"));
   assert.ok(readme.includes("English"));
+  assert.ok(fs.existsSync("assets/screenshot.png"));
+  assert.ok(readme.includes("assets/screenshot.png"));
 });
