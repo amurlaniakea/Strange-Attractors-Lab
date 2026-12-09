@@ -27,3 +27,4 @@ Demo: https://amurlaniakea.github.io/Strange-Attractors-Lab/
 - **Autor**: Pedro Sordo Martínez
 - **e-mail**: amurlaniakea@gmail.com
 - **Hugging Face**: [MagoPredator](https://huggingface.co/MagoPredator)
+- **Blog**: [magopredator en dev.to](https://dev.to/magopredator)
